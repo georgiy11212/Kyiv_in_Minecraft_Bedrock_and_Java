@@ -1,0 +1,28 @@
+name: Build and Release Kyiv Weather Addon
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build-and-release:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Package Kyiv_Weather.mcaddon
+        run: zip -r Kyiv_Weather.mcaddon Kyiv_Weather_BP Kyiv_Weather_RP
+
+      - name: Publish to latest release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: latest
+          name: Kyiv Weather Addon (v1.2 Vibe)
+          body: Автоматична збірка українського погодного аддону для карти Києва (`Kyiv_Weather.mcaddon`).
+          files: Kyiv_Weather.mcaddon
+          make_latest: "true"
