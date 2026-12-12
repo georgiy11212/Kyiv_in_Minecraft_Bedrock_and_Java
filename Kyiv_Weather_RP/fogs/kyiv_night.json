@@ -1,0 +1,16 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "kyiv:kyiv_night"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 35.0,
+        "fog_end": 135.0,
+        "fog_color": "#1E2A3D",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

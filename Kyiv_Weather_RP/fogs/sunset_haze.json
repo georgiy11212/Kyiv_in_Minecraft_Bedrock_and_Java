@@ -1,0 +1,16 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:fog_settings": {
+    "description": {
+      "identifier": "kyiv:sunset_haze"
+    },
+    "distance": {
+      "air": {
+        "fog_start": 60.0,
+        "fog_end": 210.0,
+        "fog_color": "#E8A26A",
+        "render_distance_type": "fixed"
+      }
+    }
+  }
+}

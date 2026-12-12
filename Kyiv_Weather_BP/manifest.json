@@ -1,0 +1,29 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Kyiv Vibe Weather BP",
+    "description": "Реалістична погода, освітлення та вайб Києва",
+    "uuid": "7b8f91e0-3c4a-4f1b-9a2d-111111111101",
+    "version": [1, 2, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "script",
+      "language": "javascript",
+      "uuid": "7b8f91e0-3c4a-4f1b-9a2d-111111111102",
+      "entry": "scripts/main.js",
+      "version": [1, 2, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": "1.14.0"
+    },
+    {
+      "uuid": "7b8f91e0-3c4a-4f1b-9a2d-222222222201",
+      "version": [1, 2, 0]
+    }
+  ]
+}

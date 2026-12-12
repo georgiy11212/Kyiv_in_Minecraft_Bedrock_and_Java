@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Kyiv Vibe Weather RP",
+    "description": "Атмосферний туман і світлові настрої для карти Києва",
+    "uuid": "7b8f91e0-3c4a-4f1b-9a2d-222222222201",
+    "version": [1, 2, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "7b8f91e0-3c4a-4f1b-9a2d-222222222202",
+      "version": [1, 2, 0]
+    }
+  ]
+}
